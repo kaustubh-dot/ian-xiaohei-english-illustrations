@@ -106,7 +106,7 @@ This skill defaults to Ian's "Xiaohei quirky inline illustration" style:
 
 ![Trust Bridge](examples/images/08-trust-bridge.png)
 
-These images are style calibration samples, not composition templates. (The annotations are in English — the skill defaults to English labels.) When using the skill, reinvent metaphors from your current article; do not copy the objects and compositions of old examples.
+These images are style calibration samples, not composition templates. (They were generated for Chinese articles, so their annotations are in Chinese — the skill now defaults to English labels.) When using the skill, reinvent metaphors from your current article; do not copy the objects and compositions of old examples.
 
 ---
 
@@ -295,6 +295,18 @@ Building a one-person company with an AI team. This Xiaohei illustration skill i
 - X/Twitter: [@ianneo_ai](https://x.com/ianneo_ai)
 - Website: [www.ianneo.xyz](https://www.ianneo.xyz)
 - Email: hello.neoc@gmail.com
+---
+
+## Credits
+
+This repository is an English fork of the original **[ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)** by [Ian (helloianneo)](https://github.com/helloianneo). All credit for the concept, visual style, Xiaohei character IP, skill architecture, and example illustrations goes to Ian.
+
+---
+
+## Changes in This Fork
+
+- Translated all skill files, references, prompts, and documentation from Chinese to English
+- Added an Easy Mode recipe card (metaphor menu + fill-in-the-blank template) to [`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md) so cheap models in chat apps can produce on-style illustrations without inventing metaphors
 
 ---
 
