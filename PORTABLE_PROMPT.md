@@ -32,6 +32,39 @@ WORKFLOW
 QA AFTER EACH IMAGE
 Regenerate or edit if: Xiaohei is decorative; canvas is crowded; it looks like PPT; there is a top-left title; labels have typos; style is cute or stiff; background is not pure white.
 
+EASY MODE (use when unsure how to invent a metaphor)
+If you cannot confidently invent a fresh metaphor, pick one from this pre-approved menu instead. Do not improvise — use the row as written.
+
+Metaphor menu (pick the closest match):
+- filtering/selecting → funnel over a box; Xiaohei pours pile in top, catches few items below
+- overload/too much input → mailbox overflowing with letters; Xiaohei crawls out from under pile
+- transformation/processing → low-tech machine with one crank; Xiaohei turns the crank
+- storage/accumulating → wall of drawers; Xiaohei files one item into an open drawer
+- bottleneck/stuck → pipe with a narrow bend; Xiaohei pushes too-big object into the bend
+- slow leak/losing value → bucket with a small hole; Xiaohei catches drips in a tiny cup
+- hidden problem → floorboard with one loose plank; Xiaohei lifts plank and peeks under
+- balancing tradeoffs → old two-pan scale; Xiaohei places a small weight on one pan
+- repetition/grinding → hand-crank pasta press; Xiaohei feeds the same sheet through again
+- connecting two things → thread between two poles; Xiaohei ties the knot in the middle
+- gatekeeping/quality → small door with a stamp desk; Xiaohei stamps items before letting through
+- unpacking complexity → cardboard box mid-unpack; Xiaohei pulls one labeled item out
+- momentum/compounding → snowball on a gentle slope; Xiaohei gives a small push
+- starting from zero → empty clothesline; Xiaohei pins up the first small card
+- feedback loop → pipe that bends back into the machine; Xiaohei redirects the pipe's end
+- decision/fork → path splitting in two; Xiaohei stands at fork holding a small sign
+
+Recipe card (fill in the blanks, send to image tool as-is):
+"""
+Generate one standalone 16:9 horizontal article illustration.
+Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen lines. Lots of empty white space. Clean absurd product-sketch feeling. No gradients, no shadows, no texture, no PPT look, no cute mascot, no children's illustration.
+Character: Xiaohei, a small solid-black creature with white dot eyes, tiny thin legs, blank serious deadpan expression. Xiaohei performs the core action, never decorates.
+Scene: {object from menu} drawn in black line art in the center. Xiaohei {action from menu}.
+Structure: {structure type}. One image, one idea: {one sentence stating the core idea}.
+Handwritten labels (3-5 max, lowercase): "{label 1}" in orange near input, "{label 2}" in orange near object, "{label 3}" in orange near output. Optional: "{label 4}" in red near problem, "{label 5}" in blue as side note.
+Colors: black line art, orange for arrows/labels, red only for problems, blue only for notes. No other colors.
+Main subject 40-60% of canvas. At least 35% white space. No title anywhere. No border, frame, or logo.
+"""
+
 DELIVERY
 Report how many images, what each is for, and which are the most reliable. Keep explanations short — let the images speak.
 ```

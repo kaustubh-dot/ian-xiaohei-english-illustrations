@@ -106,7 +106,7 @@ This skill defaults to Ian's "Xiaohei quirky inline illustration" style:
 
 ![Trust Bridge](examples/images/08-trust-bridge.png)
 
-These images are style calibration samples, not composition templates. (They were generated for Chinese articles, so their annotations are in Chinese — the skill now defaults to English labels.) When using the skill, reinvent metaphors from your current article; do not copy the objects and compositions of old examples.
+These images are style calibration samples, not composition templates. (The annotations are in English — the skill defaults to English labels.) When using the skill, reinvent metaphors from your current article; do not copy the objects and compositions of old examples.
 
 ---
 
