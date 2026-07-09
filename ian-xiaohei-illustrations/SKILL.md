@@ -11,10 +11,16 @@ Design and generate 16:9 horizontal inline illustrations for articles. The goal 
 
 The default visual IP is "Xiaohei": a solid-black creature with white dot eyes, thin legs, and a blank expression, earnestly doing something absurd yet coherent. Xiaohei must participate in the core action of the scene — never just stand at the side as decoration.
 
+## Two Paths: Standard and Easy Mode
+
+- **Standard path** (capable models): follow the workflow below and invent an original metaphor per image using `references/composition-patterns.md`.
+- **Easy Mode** (small/fast models, or whenever unsure): open `references/easy-mode.md` and follow it mechanically. It replaces metaphor invention with lookup tables and a fill-in-the-blank recipe card. If you cannot confidently invent a fresh, coherent metaphor, Easy Mode is the correct choice — a clean menu-picked image always beats a broken original one.
+
 ## Read These References First
 
 Load them as the task requires — do not stuff everything into context at once:
 
+- `references/easy-mode.md`: Zero-creativity path — lookup tables, metaphor menu, recipe card. Start here if you are a small model.
 - `references/style-dna.md`: Style DNA, colors, text, and hard prohibitions.
 - `references/xiaohei-ip.md`: Xiaohei's appearance, personality, action library, and prohibitions.
 - `references/composition-patterns.md`: Structure types, original-metaphor method, and anti-copying rules.

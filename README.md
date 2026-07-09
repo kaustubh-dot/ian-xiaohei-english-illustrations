@@ -248,6 +248,7 @@ The skill's process:
     ├── assets/
     │   └── examples/
     └── references/
+        ├── easy-mode.md
         ├── style-dna.md
         ├── xiaohei-ip.md
         ├── composition-patterns.md
@@ -266,6 +267,7 @@ ian-xiaohei-illustrations/
 
 ## Things to Know
 
+- **Works with small/cheap models too.** The skill ships an [Easy Mode](ian-xiaohei-illustrations/references/easy-mode.md) — a zero-creativity path built from lookup tables, a pre-approved metaphor menu, and a fill-in-the-blank recipe card. A small model following it mechanically produces on-style illustrations without having to invent anything.
 - Shorter text in images is more stable. Keep labels to 1-4 words.
 - Each image expresses one core structure — don't turn the article into a manual.
 - Xiaohei must perform the core action; if the image works fully without Xiaohei, Xiaohei is too decorative.
