@@ -1,106 +1,117 @@
 ---
 name: ian-xiaohei-illustrations
-description: 生成 Ian 风格的中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档、工作流文档、方法论、流程、结构、状态、隐喻或观点生成“怪诞”“小黑”“手绘”“正文配图”“文章插图”“配图建议”“shot list”“去标题/改图”等任务；默认使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。
+description: Generate Ian-style article illustrations. Use when the user asks to create "quirky", "Xiaohei", "hand-drawn" "article illustrations", "inline images", "illustration suggestions", "shot lists", or "remove title / edit image" tasks for articles, posts, blogs, Notion docs, workflow documentation, methodologies, processes, structures, states, metaphors, or opinions. Defaults to the Xiaohei IP, pure-white hand-drawn style, sparse red/orange/blue annotations, and a clean, restrained, but wildly imaginative visual language.
 ---
 
-# Ian 小黑怪诞正文配图
+# Ian Xiaohei Quirky Article Illustrations
 
-## 核心定位
+## Core Positioning
 
-为中文文章设计和生成 16:9 横版正文配图。目标不是做商业插画、PPT 信息图或可爱卡通，而是把文章里的关键判断、流程、结构、状态或隐喻，变成一张清爽、怪诞、有创意、可读但不说明书的手绘解释图。
+Design and generate 16:9 horizontal inline illustrations for articles. The goal is not commercial illustration, PPT infographics, or cute cartoons — it is to turn a key judgment, process, structure, state, or metaphor from the article into a clean, quirky, creative, readable-but-not-instructional hand-drawn explanatory image.
 
-默认视觉 IP 是“小黑”：黑色实心、白点眼、细腿、空表情，认真做一件荒诞但成立的事。小黑必须参与画面的核心动作，不能只是站在旁边当装饰。
+The default visual IP is "Xiaohei": a solid-black creature with white dot eyes, thin legs, and a blank expression, earnestly doing something absurd yet coherent. Xiaohei must participate in the core action of the scene — never just stand at the side as decoration.
 
-## 先读这些参考
+## Two Paths: Standard and Easy Mode
 
-按任务需要读取，不要一次塞满上下文：
+- **Standard path** (capable models): follow the workflow below and invent an original metaphor per image using `references/composition-patterns.md`.
+- **Easy Mode** (small/fast models, or whenever unsure): open `references/easy-mode.md` and follow it mechanically. It replaces metaphor invention with lookup tables and a fill-in-the-blank recipe card. If you cannot confidently invent a fresh, coherent metaphor, Easy Mode is the correct choice — a clean menu-picked image always beats a broken original one.
 
-- `references/style-dna.md`：风格 DNA、颜色、文字、禁忌。
-- `references/xiaohei-ip.md`：小黑 IP 的形象、性格、动作库和禁忌。
-- `references/composition-patterns.md`：结构类型、原创隐喻方法和反复刻规则。
-- `references/prompt-template.md`：单张生图提示词模板。
-- `references/qa-checklist.md`：生成后检查和迭代规则。
-- `assets/examples/`：只作低频视觉校准，不进入默认生成路径。不要照抄这些案例的构图、物件或标注。
+## Read These References First
 
-## 工作流
+Load them as the task requires — do not stuff everything into context at once:
 
-### 1. 消化正文
+- `references/easy-mode.md`: Zero-creativity path — lookup tables, metaphor menu, recipe card. Start here if you are a small model.
+- `references/style-dna.md`: Style DNA, colors, text, and hard prohibitions.
+- `references/xiaohei-ip.md`: Xiaohei's appearance, personality, action library, and prohibitions.
+- `references/composition-patterns.md`: Structure types, original-metaphor method, and anti-copying rules.
+- `references/prompt-template.md`: Per-image generation prompt template.
+- `references/qa-checklist.md`: Post-generation checks and iteration rules.
+- `references/troubleshooting.md`: Fixes for common image-model failures.
+- `assets/examples/`: Low-frequency visual calibration only — not part of the default generation path. Never copy the compositions, objects, or labels of these examples.
 
-先读用户给的正文、链接、Notion 页面、Markdown 文件或截图内容。提炼：
+## Workflow
 
-- 核心观点是什么
-- 哪些段落承担认知转折
-- 哪些内容适合用图解释
-- 哪些地方只适合文字，不需要图
+### 1. Digest the Article
 
-不要平均配图。优先选择“认知锚点”，例如：核心判断、两个断点、输入输出闭环、分流、前后对比、一鱼多吃、承接路径、常见坑、角色状态变化。
+Read the user's article, link, Notion page, Markdown file, or screenshot content. Extract:
 
-### 2. 先出配图策略
+- What is the core argument
+- Which paragraphs carry a cognitive turning point
+- Which content benefits from a visual explanation
+- Which parts should stay as text and need no image
 
-如果用户只是说“分析怎么配图 / 思考哪些地方需要配图”，先给 shot list。每张图写清楚：
+Do not spread images evenly. Prioritize "cognitive anchors", for example: a core judgment, two breakpoints, an input-output loop, a fork/split, a before/after contrast, one-source-many-uses, a handoff path, common pitfalls, or a character state change.
 
-- 放在哪个段落后
-- 图的主题
-- 核心意思
-- 结构类型
-- 小黑在图里做什么
-- 建议元素
-- 建议中文标注词
+### 2. Produce the Illustration Strategy First
 
-默认 4-8 张。文章很短时 1-3 张；长文也不要轻易超过 9 张。够用就好，避免把正文做成画册。
+If the user only asks to "analyze where images fit / think about what needs illustrating", output a shot list first. For each image, specify:
 
-### 3. 单张生成
+- Which paragraph it goes after
+- The image's theme
+- The core idea it expresses
+- The structure type
+- What Xiaohei is doing in the image
+- Suggested elements
+- Suggested short handwritten label words
 
-如果用户明确要求“生成 / 输出 / 做图 / 帮我生成”，不要停下来等确认；用内置 `image_gen` 每张单独生成。不要把多张图拼在一张里。
+Default to 4-8 images. Very short articles get 1-3; even long articles should rarely exceed 9. Enough is enough — do not turn the article into a picture book.
 
-每张图只讲一个核心结构。提示词必须包含：
+### 3. Generate One Image at a Time
 
-- 16:9 横版中文正文配图
-- 纯白背景
-- 黑色手绘线稿
-- 少量红色/橙色/蓝色中文手写批注
-- 大量留白
-- 小黑作为核心动作主体
-- 禁止 PPT、商业插画、幼稚可爱、复杂架构、左上角类型标题
+If the user explicitly asks to "generate / output / make images", do not stop to wait for confirmation; use the built-in image generation tool and generate each image separately. Never combine multiple illustrations into one image.
 
-不要复刻过往案例。案例只提供风格密度和小黑参与方式，不能直接复用“传送带断点 / 小黑拉线 / 素材鱼 / 盖章工具箱 / 常见坑路径”等已有构图，除非用户明确要求复刻某张图。每次都要从当前文章重新发明一个奇怪但成立的隐喻。
+Each image expresses exactly one core structure. The prompt must include:
 
-### 4. 检查与迭代
+- 16:9 horizontal article illustration
+- Pure white background
+- Black hand-drawn line art
+- A few red/orange/blue handwritten English annotations
+- Generous empty white space
+- Xiaohei as the core action subject
+- No PPT, no commercial illustration, no childish cuteness, no complex architecture diagrams, no title text in the top-left corner
 
-生成后检查 `references/qa-checklist.md`。如果出现以下问题，优先重生成或局部编辑：
+Do not replicate past examples. The examples only convey style density and how Xiaohei participates. Never directly reuse existing compositions such as "conveyor-belt breakpoints / Xiaohei pulling the judgment lever / the source fish / the stamp toolbox / the pitfall path" — unless the user explicitly asks to replicate a specific image. Reinvent a strange-but-coherent metaphor from the current article every time.
 
-- 小黑只是装饰
-- 画面太满
-- 太像流程图/PPT
-- 中文太多或错字严重
-- 左上角出现“常见坑/流程图/系统架构图”等标题
-- 画风太可爱、幼稚、死板
-- 背景不是干净白底
+### 4. Check and Iterate
 
-### 5. 保存交付
+After generation, run `references/qa-checklist.md`. Regenerate or locally edit first if any of these appear:
 
-如果用户在 workspace 内工作，把最终图复制到：
+- Xiaohei is merely decorative
+- The canvas is too crowded
+- It looks like a flowchart/PPT
+- Too much text or serious typos
+- A title like "Common Pitfalls / Workflow / System Architecture" appears in the top-left corner
+- The style is too cute, childish, or stiff
+- The background is not clean pure white
+
+### 5. Save and Deliver
+
+If the user is working inside a workspace, copy the final images to:
 
 ```text
 assets/<article-slug>-illustrations/
 ```
 
-按顺序命名：
+Name them in order:
 
 ```text
 01-topic-name.png
 02-topic-name.png
 ```
 
-保留原始生成文件，不要覆盖已有资产，除非用户明确要求替换。
+Keep the original generated files. Never overwrite existing assets unless the user explicitly asks for replacement.
 
-## 输出口径
+## Output Style
 
-生成前的策略输出要短而准。生成后的交付要包含：
+Strategy output before generation should be short and precise. Delivery after generation should include:
 
-- 生成了几张
-- 每张图的用途
-- 保存路径
-- 哪些图最稳，哪些图是可选
+- How many images were generated
+- What each image is for
+- Save paths
+- Which images are the most reliable and which are optional
 
-不要长篇解释风格理论；让图自己说话。
+Do not write long essays about style theory; let the images speak for themselves.
+
+## Language Note
+
+The default annotation language is English (short handwritten labels render most reliably). If the source article is in another language and the user wants matching labels, keep every label to 1-4 words / 2-8 characters and reduce the label count — the shorter the text, the more stable the generation.

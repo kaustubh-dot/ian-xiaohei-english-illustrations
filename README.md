@@ -1,200 +1,240 @@
 # Ian Xiaohei Illustrations
 
-> 把中文文章里的判断、流程、状态和隐喻，变成一张张白底、手绘、怪诞但清爽的正文配图。
+> Turn the judgments, processes, states, and metaphors in your articles into clean, hand-drawn, quirky inline illustrations on pure white paper.
 >
-> 16:9 横版 | 小黑 IP | 纯白手绘 | 少量红橙蓝中文批注 | Codex Skill
+> 16:9 horizontal | Xiaohei IP | Pure white hand-drawn | Sparse red/orange/blue annotations | AI Agent Skill
 
 ---
 
-## 这个仓库是什么
+## What This Repository Is
 
-Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
+Ian Xiaohei Illustrations is an AI agent skill that guides AI agents in generating inline illustrations for articles, posts, blogs, Notion docs, and methodology content.
 
-它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、流程、结构、状态或隐喻，变成一张有记忆点的 16:9 手绘解释图。
+It is not a generic illustration prompt, and it is not a PPT infographic template. Its core goal: first understand the cognitive anchors in an article, then turn one of its judgments, processes, structures, states, or metaphors into a memorable 16:9 hand-drawn explanatory image.
 
-默认视觉 IP 是“小黑”：一个黑色实心、白点眼、细腿、空表情的小角色。小黑不是吉祥物，不是贴纸，也不是站在角落里的装饰物，而是正在认真参与系统运转的荒诞工作者。
+The default visual IP is "Xiaohei" (from Chinese 小黑, "Little Black"): a small solid-black character with white dot eyes, thin legs, and a blank expression. Xiaohei is not a mascot, not a sticker, and not a decoration standing in the corner — Xiaohei is an absurd worker earnestly participating in the operation of a system.
 
-一句话：**让 AI 不只是“配一张图”，而是把文章里的一个关键认知动作画出来。**
+In one sentence: **make the AI not just "add an image", but draw one key cognitive move from the article.**
 
----
-
-## 适合谁用
-
-特别适合：
-
-- 写中文文章，需要正文配图和文章插图的人
-- 做知识型内容、方法论内容、AI 工作流内容的人
-- 想把抽象判断画成具体隐喻的人
-- 想要一种比 PPT 信息图更轻、更怪、更有个人识别度的配图风格的人
-- 用 Codex 做内容生产，希望稳定复用一套视觉语言的人
-
-不适合：
-
-- 想要商业插画、品牌 KV 或精致扁平插画的人
-- 想要传统 PPT 信息图、复杂架构图或流程图的人
-- 想要儿童卡通、可爱 IP、表情包风格的人
-- 想把大量正文、长段解释或完整课程页塞进一张图里的人
-- 需要严格可编辑矢量源文件的人
+The skill works out of the box in Claude Code, Codex, and Antigravity, with a portable prompt for ChatGPT, Claude.ai, and Gemini.
 
 ---
 
-## 它会产出什么
+## Who It's For
 
-默认输出：
+Especially good for:
 
-- 16:9 横版正文配图
-- 一篇文章的 4-8 张 shot list
-- 每张图的主题、核心意思、结构类型、小黑动作和中文标注建议
-- 最终 PNG 图片，保存到 workspace 的 `assets/<article-slug>-illustrations/`
+- People who write articles and need inline images and article illustrations
+- People making knowledge content, methodology content, or AI workflow content
+- People who want to draw abstract judgments as concrete metaphors
+- People who want an illustration style lighter, stranger, and more personally recognizable than PPT infographics
+- People producing content with AI agents who want a stable, reusable visual language
 
-默认不输出：
+Not for:
+
+- People who want commercial illustration, brand key visuals, or polished flat illustration
+- People who want traditional PPT infographics, complex architecture diagrams, or flowcharts
+- People who want children's cartoons, cute IPs, or sticker-pack styles
+- People who want to cram long body text, lengthy explanations, or full course pages into one image
+- People who need strictly editable vector source files
+
+---
+
+## What It Produces
+
+Default output:
+
+- 16:9 horizontal inline illustrations
+- A shot list of 4-8 images per article
+- For each image: theme, core idea, structure type, Xiaohei's action, and suggested annotation words
+- Final PNG images, saved to `assets/<article-slug>-illustrations/` in the workspace
+
+Not produced by default:
 
 - PPTX / PDF / Keynote
-- SVG / HTML / Canvas 可编辑图
-- 商业海报或封面 KV
-- 大段文字型信息图
+- SVG / HTML / Canvas editable graphics
+- Commercial posters or cover key visuals
+- Text-heavy infographics
 
 ---
 
-## 视觉风格
+## Visual Style
 
-这个 skill 默认使用 Ian 的“小黑怪诞正文配图”风格：
+This skill defaults to Ian's "Xiaohei quirky inline illustration" style:
 
-- 纯白背景，不要纸纹、米色、阴影、渐变
-- 黑色手绘线稿，细线，轻微抖动
-- 大量留白，主体只占画面约 40%-60%
-- 少量红色、橙色、蓝色中文手写批注
-- 一张图只表达一个核心动作、结构、状态或隐喻
-- 小黑必须参与核心动作，不能只是装饰
-- 怪诞、有创意、清爽，但不幼稚、不卖萌
-
----
-
-## 示例效果
-
-### 两个断点
-
-![两个断点](examples/images/01-two-breakpoints.png)
-
-### 按目的分拣
-
-![按目的分拣](examples/images/02-sort-by-purpose.png)
-
-### 一鱼多吃
-
-![一鱼多吃](examples/images/03-one-fish-many-uses.png)
-
-### 承接路径
-
-![承接路径](examples/images/04-handoff-path.png)
-
-### 信息井
-
-![信息井](examples/images/05-information-well.png)
-
-### 想法压机
-
-![想法压机](examples/images/06-idea-press.png)
-
-### 内容发酵
-
-![内容发酵](examples/images/07-content-fermentation.png)
-
-### 信任桥
-
-![信任桥](examples/images/08-trust-bridge.png)
-
-这些图片是风格校准样例，不是构图模板。使用时应该从当前文章重新发明隐喻，不要照抄旧案例的物件和构图。
+- Pure white background — no paper texture, beige, shadows, or gradients
+- Black hand-drawn line art, thin lines, slight wobble
+- Generous whitespace; the main subject occupies only ~40%-60% of the canvas
+- A few red, orange, and blue handwritten annotations
+- One image expresses exactly one core action, structure, state, or metaphor
+- Xiaohei must participate in the core action, never just decorate
+- Quirky, creative, and clean — but never childish or cutesy
 
 ---
 
-## 安装
+## Example Results
 
-克隆仓库：
+### Two Breakpoints
+
+![Two Breakpoints](examples/images/01-two-breakpoints.png)
+
+### Sort by Purpose
+
+![Sort by Purpose](examples/images/02-sort-by-purpose.png)
+
+### One Fish, Many Uses
+
+![One Fish, Many Uses](examples/images/03-one-fish-many-uses.png)
+
+### Handoff Path
+
+![Handoff Path](examples/images/04-handoff-path.png)
+
+### Information Well
+
+![Information Well](examples/images/05-information-well.png)
+
+### Idea Press
+
+![Idea Press](examples/images/06-idea-press.png)
+
+### Content Fermentation
+
+![Content Fermentation](examples/images/07-content-fermentation.png)
+
+### Trust Bridge
+
+![Trust Bridge](examples/images/08-trust-bridge.png)
+
+These images are style calibration samples, not composition templates. (They were generated for Chinese articles, so their annotations are in Chinese — the skill now defaults to English labels.) When using the skill, reinvent metaphors from your current article; do not copy the objects and compositions of old examples.
+
+---
+
+## Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git
 cd ian-xiaohei-illustrations
 ```
 
-复制 skill 到 Codex skills 目录：
+The skill folder that gets installed is `ian-xiaohei-illustrations/`. The root README, LICENSE, NOTICE, and examples are GitHub documentation.
+
+### Codex (OpenAI Codex CLI)
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 cp -R ./ian-xiaohei-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
-安装后，在 Codex 里使用：
+Then use it in Codex:
 
 ```text
-Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张小黑怪诞正文配图。
+Use $ian-xiaohei-illustrations to design and generate 5 quirky Xiaohei inline illustrations for this article.
 ```
+
+### Claude Code
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R ./ian-xiaohei-illustrations ~/.claude/skills/
+```
+
+Claude Code auto-discovers the skill from its `SKILL.md` description. Just ask:
+
+```text
+Generate quirky Xiaohei article illustrations for this article: <paste article>
+```
+
+For a single project, copy it into `.claude/skills/` inside the project instead.
+
+### Antigravity (Google)
+
+```bash
+mkdir -p ~/.antigravity/skills
+cp -R ./ian-xiaohei-illustrations ~/.antigravity/skills/
+```
+
+Antigravity uses the same `SKILL.md` convention and will pick the skill up automatically. (You can also install it per-workspace under `.antigravity/skills/`.)
+
+### Gemini CLI
+
+Add the skill as context by copying the folder into your project and referencing it in `GEMINI.md`:
+
+```bash
+cp -R ./ian-xiaohei-illustrations ./skills/ian-xiaohei-illustrations
+echo "When asked for article illustrations, follow ./skills/ian-xiaohei-illustrations/SKILL.md" >> GEMINI.md
+```
+
+### ChatGPT, Claude.ai, Gemini (chat apps)
+
+These apps don't load file-based skills. Use the condensed single-message version instead: copy the prompt from [PORTABLE_PROMPT.md](PORTABLE_PROMPT.md) into your custom instructions, a custom GPT, a Claude Project, or a Gemini Gem, then paste your article.
 
 ---
 
-## 怎么用
+## How to Use
 
-### 只做配图规划
-
-```text
-Use $ian-xiaohei-illustrations 先不要生图。
-请分析下面这篇文章哪里值得配图，输出 5 张左右的 shot list。
-每张图写清楚：放在哪段后、主题、核心意思、结构类型、小黑在做什么、建议中文标注词。
-
-<粘贴文章>
-```
-
-### 直接生成正文配图
+### Illustration planning only
 
 ```text
-Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张小黑怪诞正文配图。
-要求：16:9 横版、纯白背景、黑色手绘线稿、少量红橙蓝中文手写批注。
+Use $ian-xiaohei-illustrations but do not generate images yet.
+Analyze where this article deserves illustrations and output a shot list of about 5 images.
+For each image specify: which paragraph it follows, theme, core idea, structure type, what Xiaohei is doing, and suggested label words.
 
-<粘贴文章>
+<paste article>
 ```
 
-### 为单个概念生成一张图
+### Generate inline illustrations directly
 
 ```text
-Use $ian-xiaohei-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去”生成一张正文配图。
-画面要怪诞但清爽，小黑必须承担核心动作。
+Use $ian-xiaohei-illustrations to generate 4 quirky Xiaohei inline illustrations for the article below.
+Requirements: 16:9 horizontal, pure white background, black hand-drawn line art, a few red/orange/blue handwritten annotations.
+
+<paste article>
 ```
 
-### 去掉图里的标题或错误文字
+### Generate one image for a single concept
 
 ```text
-Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
+Use $ian-xiaohei-illustrations to generate one inline illustration for: "Trust isn't shouted into existence — it's laid down one piece of evidence at a time."
+The scene should be quirky but clean, and Xiaohei must perform the core action.
 ```
 
-更多示例见 [examples/prompts.md](examples/prompts.md)。
+### Remove a title or wrong text from an image
+
+```text
+Use $ian-xiaohei-illustrations to edit this image: remove the "Workflow" title in the top-left corner and keep everything else unchanged.
+```
+
+More examples in [examples/prompts.md](examples/prompts.md).
 
 ---
 
-## 工作流程
+## Workflow
 
-这个 skill 的流程是：
+The skill's process:
 
-1. 读取文章、Markdown、Notion 内容、截图或用户给的主题
-2. 提炼核心观点、认知转折、流程结构和适合视觉化的段落
-3. 先输出 shot list：每张图只选一个认知锚点
-4. 为每张图选择结构类型：Workflow、系统局部、前后对比、角色状态、概念隐喻、方法分层、地图路线或小漫画分镜
-5. 重新发明一个低科技、怪诞但成立的物理隐喻
-6. 让小黑承担核心动作
-7. 每张图单独调用图像模型生成
-8. 按 QA checklist 检查：白底、留白、小黑动作、中文标注、非 PPT 感、非旧案例复刻
-9. 保存最终 PNG，并报告用途和路径
+1. Read the article, Markdown, Notion content, screenshots, or the topic the user gives
+2. Extract core arguments, cognitive turning points, process structures, and paragraphs suited to visualization
+3. Output a shot list first: each image gets exactly one cognitive anchor
+4. Choose a structure type for each image: Workflow, System Slice, Before/After Contrast, Character States, Conceptual Metaphor, Method Layers, Map Route, or Mini Comic Panels
+5. Reinvent a low-tech, quirky-but-coherent physical metaphor
+6. Give Xiaohei the core action
+7. Call the image model separately for each image
+8. Check against the QA checklist: white background, whitespace, Xiaohei's action, label quality, non-PPT feel, no old-example replication
+9. Save final PNGs and report their purpose and paths
 
 ---
 
-## 目录结构
+## Directory Structure
 
 ```text
 .
 ├── README.md
 ├── LICENSE
 ├── NOTICE.md
-├── assets/
-│   └── ian-wechat-qr.jpg
+├── PORTABLE_PROMPT.md
 ├── examples/
 │   ├── images/
 │   │   ├── 01-two-breakpoints.png
@@ -208,74 +248,56 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
     ├── assets/
     │   └── examples/
     └── references/
+        ├── easy-mode.md
         ├── style-dna.md
         ├── xiaohei-ip.md
         ├── composition-patterns.md
         ├── prompt-template.md
-        └── qa-checklist.md
+        ├── qa-checklist.md
+        └── troubleshooting.md
 ```
 
-真正需要安装到 Codex 的是子目录：
+The part that actually needs installing into your agent is the subdirectory:
 
 ```text
 ian-xiaohei-illustrations/
 ```
 
-根目录的 README、LICENSE、NOTICE 和 examples 是 GitHub 分享文档。
+---
+
+## Things to Know
+
+- **Works with small/cheap models too.** The skill ships an [Easy Mode](ian-xiaohei-illustrations/references/easy-mode.md) — a zero-creativity path built from lookup tables, a pre-approved metaphor menu, and a fill-in-the-blank recipe card. A small model following it mechanically produces on-style illustrations without having to invent anything.
+- Shorter text in images is more stable. Keep labels to 1-4 words.
+- Each image expresses one core structure — don't turn the article into a manual.
+- Xiaohei must perform the core action; if the image works fully without Xiaohei, Xiaohei is too decorative.
+- Example images are only for calibrating line density, whitespace, color restraint, and how Xiaohei participates — never replicate their compositions.
+- AI image models can produce typos, hallucinated labels, style drift, or unwanted titles — always review after generating. See [troubleshooting.md](ian-xiaohei-illustrations/references/troubleshooting.md) for fixes.
+- If typos persist, cut the number of labels and regenerate.
 
 ---
 
-## 注意事项
+## Related Projects
 
-- 图片里的中文文字越短越稳定。
-- 每张图只讲一个核心结构，不要把文章做成说明书。
-- 小黑必须承担核心动作；如果去掉小黑画面仍然完全成立，说明小黑太装饰了。
-- 示例图只用于校准线条密度、留白、颜色克制和小黑参与方式，不要复刻构图。
-- AI 图像模型可能出现错字、幻觉标签、风格漂移或多余标题，生成后需要检查。
-- 如果中文错字严重，优先减少标注词并重生成。
+- [Ian Handdrawn PPT](https://github.com/helloianneo/ian-handdrawn-ppt) — Hand-drawn technical PPT-style page image generation skill
+- [Awesome Claude Code Skills](https://github.com/helloianneo/awesome-claude-code-skills) — Curated collection of Claude Code Skills / Agents / Plugins
+- [Obsidian + Claude AI Second Brain](https://github.com/helloianneo/obsidian-ai-second-brain) — Guide to building a personal knowledge base with Obsidian + Claude AI
 
 ---
 
-## 相关项目
+## About the Author
 
-- [Ian Handdrawn PPT](https://github.com/helloianneo/ian-handdrawn-ppt) — 中文手绘技术 PPT-style 页面图生成 Skill
-- [Awesome Claude Code Skills](https://github.com/helloianneo/awesome-claude-code-skills) — Claude Code Skills / Agents / Plugins 精选合集
-- [Obsidian + Claude AI Second Brain](https://github.com/helloianneo/obsidian-ai-second-brain) — Obsidian + Claude AI 个人知识库搭建指南
+**Ian** — Product designer / one-person-company practitioner / AI builder
 
----
-
-## 关于作者
-
-**Ian (伊恩)** — 产品设计师 / 一人公司实践者 / AI Builder
-
-用 AI 团队打造一人公司。
+Building a one-person company with an AI team. This Xiaohei illustration skill is one small tool in Ian's AI-powered personal production system.
 
 - GitHub: [helloianneo](https://github.com/helloianneo)
 - X/Twitter: [@ianneo_ai](https://x.com/ianneo_ai)
-- 网站: [www.ianneo.xyz](https://www.ianneo.xyz)
-- 微信: `ianneoxyz`
-- 邮箱: hello.neoc@gmail.com
-
----
-
-## 继续探索
-
-这套小黑配图 Skill，只是我用 AI 搭建个人生产系统里的一个小工具。
-
-如果你也在用 AI 做内容、知识库、工作流或产品化，可以继续看我的网站：[www.ianneo.xyz](https://www.ianneo.xyz)。
-
-只想先观察，可以关注我的 [X/Twitter](https://x.com/ianneo_ai)。
-
-想了解 Indie Builders Club，加微信：`ianneoxyz`，备注「OPC」。
-
-<p>
-  <img src="assets/ian-wechat-qr.jpg" alt="Ian 微信二维码" width="120">
-</p>
-
-不方便扫码也可以搜索微信：`ianneoxyz`。
+- Website: [www.ianneo.xyz](https://www.ianneo.xyz)
+- Email: hello.neoc@gmail.com
 
 ---
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE). Attribution requirements in [NOTICE.md](NOTICE.md).
